@@ -1,8 +1,0 @@
-# chunker read pdf
-pypdf
-# genai client->vertexai embeddings
-google-genai
-chromadb
-fastapi
-streamlit
-google-cloud-bigquerys
